@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "hacker_news": {
+      "enabled": true,
+      "api_url": "https://hacker-news.firebaseio.com/v0",
+      "max_items": 10
+    },
+    "github_trending": {
+      "enabled": true,
+      "url": "https://github.com/trending",
+      "max_items": 10
+    },
+    "reddit": {
+      "enabled": true,
+      "subreddits": ["programming", "technology", "webdev"],
+      "max_items": 10
+    }
+  },
+  "output": {
+    "format": "markdown",
+    "directory": "data",
+    "filename_template": "tech_trends_{date}.md"
+  }
+}
